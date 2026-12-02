@@ -1,3 +1,5 @@
+# [RECUPERAÇÃO](https://docs.google.com/forms/d/e/1FAIpQLSdvL9B9rJhaFn284YdK83iiJ8JT3eiWWShDX7_6XSRZZOjXgA/viewform?usp=header)
+
 # SEMANA 1
 #### 📖 ATIVIDADES
 - Lista de Exercícios - Aula 1
