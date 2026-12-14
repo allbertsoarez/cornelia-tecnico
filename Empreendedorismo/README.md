@@ -1,7 +1,3 @@
-# PROVA - EMPREENDEDORISMO
-
----
-
 # 📖 SEMANA 1
 
 #### ATIVIDADES
